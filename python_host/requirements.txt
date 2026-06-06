@@ -7,7 +7,7 @@ hidapi>=0.14.0
 pycaw>=20220416
 
 # Windows API access (window management, media keys)
-pywin32>=305
+pywin32>=312
 
 # COM types (required by pycaw)
 comtypes>=1.2.0
